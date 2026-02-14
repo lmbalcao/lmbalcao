@@ -1,3 +1,14 @@
+
+## [v1.0.1] - 2026-02-14
+
+- chore: apply repository template (forgejo actions + standards)
+- mensagem
+- xcv
+- vvxc
+- Clean up README by removing unnecessary comments
+- Clean up README by removing unnecessary comments
+- Initial commit
+
 # Changelog
 
 Todas as alterações relevantes a este projeto serão documentadas aqui.
