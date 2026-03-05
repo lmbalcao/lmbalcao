@@ -1,53 +1,84 @@
-# Luís Balcão
+# lmbalcao
 
-Arquitectura de Sistemas • Automação • Infraestrutura Reproduzível
+Repositorio de perfil e referencia institucional/profissional.
 
-Profissional com background em contabilidade e fiscalidade, focado no desenho e automação de infraestrutura.  
-Combino visão de negócio com execução técnica, estruturando sistemas com previsibilidade, controlo e escalabilidade.
-
----
-
-## Diferencial
-
-- Integração entre lógica financeira e arquitectura técnica  
-- Infraestrutura desenhada com foco em controlo operacional  
-- Automatização para redução de fricção e risco  
-- Pensamento sistémico aplicado a tecnologia  
+> Estado do projeto: ativo.
+> Foco em identidade tecnica e links para projetos.
 
 ---
 
-## Áreas de Foco
+## Ambiente suportado
 
-- Infraestrutura como Código (Terraform)  
-- Orquestração de containers (Docker / Compose)  
-- Proxmox & virtualização  
-- Deploy automatizado  
-- Arquitectura de homelab avançada  
-- Integração sistemas–negócio  
+Previsto para:
+
+* Renderizacao Markdown em Forgejo/Git
 
 ---
 
-## Projectos
+## Requisitos
 
-### Lazyterra  
-Framework de bootstrap e gestão de infraestrutura baseada em Terraform.
-
-### lbtec.org  
-Laboratório contínuo de arquitectura e experimentação técnica.
+* Nenhuma dependencia de runtime.
+* Apenas edicao do `README.md` e metadata do repositorio.
 
 ---
 
-## Filosofia Operacional
+## Seguranca
 
-- Tudo versionado  
-- Tudo automatizado  
-- Infraestrutura reproduzível  
-- Dependências explícitas  
-- Complexidade controlada  
+* Nao publicar dados pessoais sensiveis.
+* Validar links externos antes de publicar.
 
 ---
 
-## Contacto
+## Instalacao
 
-Website: https://lbtec.org  
-Email: lmbalcao@gmail.com
+### 1) Clonar repositorio
+
+```bash
+git clone https://forgejo.lbtec.org/lmbalcao/lmbalcao.git
+cd lmbalcao
+```
+
+---
+
+## Configuracao
+
+Atualizar secao de perfil diretamente no `README.md`.
+
+---
+
+## Servicos
+
+| Item | Funcao |
+| ---- | ------ |
+| `README.md` | Perfil profissional e posicionamento |
+| `CHANGELOG.md` | Historico de alteracoes |
+| `VERSION` | Versao documental do repositorio |
+
+---
+
+## Persistencia
+
+Conteudo versionado em Git.
+
+---
+
+## Arquitetura
+
+```mermaid
+flowchart TD
+    Readme[README perfil] --> Publicacao[Forgejo profile/repo]
+```
+
+---
+
+## Troubleshooting
+
+### Link quebrado
+
+Rever URLs no README e atualizar referencias.
+
+---
+
+## Notas
+
+* Este repositorio e documental, sem aplicacao executavel.
