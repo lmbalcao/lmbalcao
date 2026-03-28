@@ -36,7 +36,7 @@ Regras de bump (Custom SemVer):
 
 ## [Unreleased]
 
-## [v2.0.3] - 2026-03-28
+## [v2.0.4] - 2026-03-28
 
-- chore: normalize repository hygiene
+- docs(repo): sync operational docs with current behavior
 
