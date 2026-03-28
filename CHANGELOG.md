@@ -36,7 +36,7 @@ Regras de bump (Custom SemVer):
 
 ## [Unreleased]
 
-## [v2.0.2] - 2026-03-19
+## [v2.0.3] - 2026-03-28
 
-- chore: apply template baseline
+- chore: normalize repository hygiene
 
