@@ -6,6 +6,8 @@
 
 📍 Corroios, Almada · 📞 +351 928 386 661 · 📧 lmbalcao@gmail.com · 🌐 [lbtec.org](https://lbtec.org)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lmbalcao/)
+
 </div>
 
 ---
@@ -20,6 +22,8 @@ Profissional com mais de 20 anos de experiência combinada em contabilidade, fis
 
 ### LBtec — Serviços Tecnológicos · `2024 — Presente`
 **Fundador · Técnico de Sistemas e Infraestrutura**
+
+[![Website](https://img.shields.io/badge/lbtec.org-4A90E2?style=flat&logo=google-chrome&logoColor=white)](https://lbtec.org) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/351928386661) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://facebook.com/lbtecst) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/lbtecst)
 
 - Prestação de serviços de instalação, configuração e manutenção de sistemas a particulares e empresas na Margem Sul e Grande Lisboa
 - Suporte técnico em redes domésticas e empresariais, diagnóstico de avarias
